@@ -1,0 +1,298 @@
+body{
+    background-color: rgba(102, 153, 0);
+}
+.wufooImg{
+    width: 9em;
+    height: 4em;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+.content{
+    justify-items: center;
+    padding-top: 10px;
+    font-family: "Lucida Grande","Lucida Sans Unicode", Tahoma, sans-serif;
+}
+.img{
+    width: 37.3em;
+    height: 5em;
+    margin-top: 0;
+    background-color: rgba(153, 204, 0);   
+}
+.heading{
+    padding-top: 20px;
+    font-size: 23px;
+     color:  #444444;
+}
+.line{
+    margin-right: 30px;
+     border-top: 1px dotted rgb(195, 195, 195);
+     margin-bottom: 10px;  
+     margin-top: 10px; 
+}
+.container{
+    background-color: rgba(255, 255, 255);
+    width: 36em;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.loan{
+    font-size: 12px;
+    height: 50px;
+    padding-top: 5px;
+    padding-left: 5px;  
+    font-weight: 600;
+    color : #333333;
+}
+.loan:hover{
+    background-color: rgba(255, 247, 192);
+    width: 46em;     
+}
+.homeLoan{
+    width: 20em;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+    margin-top: 5px;  
+}
+.loanAmount{
+    font-size: 12px;
+    height: 5.5em;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    font-weight: 600;
+    color : #333333;
+}
+.loanAmount:hover{
+    width: 45em;
+    background-color: rgba(255, 247, 192) ;
+}
+.dot{
+    margin-top: 10px;
+}
+.dollar{
+    padding-left: 20Px;
+    font-size: 11px;
+    color: rgb(75, 75, 75);
+    padding-top: 5px;
+}
+.dollarInput{
+    width: 6em;
+    margin-left: 10px;
+    padding-bottom: 10px;
+    margin-right: 5px;
+    margin-top: 5px;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+}
+.cent{
+    padding-left: 5px;
+    font-size: 11px;
+    color: rgb(75, 75, 75);
+    padding-top: 5px;   
+}
+.centInput{
+    width: 15px;
+    padding-bottom: 10px;
+    margin-left: 5px;
+    margin-top:5px;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+}
+.dollarCent{
+    display: flex;
+}
+.locationContainer{
+    padding-left: 5px;
+    color : #333333;
+}
+.locationContainer:hover{
+    background-color: rgba(255, 247, 192);  
+    width: 34.5em;
+}
+.location{
+    height: 17em;
+    padding-top: 20px;
+    font-family: sans-serif;
+    font-size: 13px;
+    color: rgb(75, 75, 75);
+}
+.address{
+    font-weight: 600;
+    font-size: 13px;
+    color : #333333;
+}
+.stateContainer{
+    display: flex;
+    height: 4em;
+}
+.street{
+    font-size: 11px;
+    padding-top: 5px;
+}
+.streetInput{
+    width:40em;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;    
+}
+.streetInputLine{
+    width: 40em;
+    margin-top: 10px;
+     border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+    padding-top: 7px;
+}
+.cityInput{
+    width: 19em;
+    margin-top: 10px;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+    padding-top: 7px;
+}
+.stateCountry{
+    padding-left: 20px;
+}
+.age{
+  width: 10em;
+}
+.name{
+    font-size: 16px;
+    padding-top:10px;
+    padding-bottom: 10px ;
+    padding-left: 5px;
+    height: 60px;
+    color: rgb(75, 75, 75);
+}
+.name:hover{
+  background-color:rgba(255, 247, 192);
+  width: 34.5em;
+}
+.titleInput{
+    width:15px;
+    height: 20px;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+}
+.title{
+    font-size: 13px;
+    padding-top: 5px;
+}
+.firstInput{
+    width: 70px;
+    height: 20px;
+    margin-left: 5px;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+   box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+}
+.first{
+    font-size: 13px;
+    padding-left: 25px;
+    padding-top: 5px;
+}
+.lastInput{
+    width:80px;
+    height: 20px;
+    margin-left: 5px;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+}
+.last{
+    font-size: 13px;
+    padding-left:40px;
+    padding-top: 5px;
+}
+.suffixInput{
+    width:20px;
+    height: 20px;
+    margin-left: 5px;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+   box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+}
+.suffix{
+    font-size: 13px;
+    padding-left: 5px;   
+    padding-top: 5px;
+}
+.primaryPhone{
+    font-size: 13px;
+    height: 70px;
+    padding-top: 20px;
+    padding-left: 5px;
+    font-weight: 600;
+    color : #333333;
+}
+.primaryPhone:hover{
+    background-color: rgba(255, 247, 192);
+    width: 42em;
+}
+.phoneInput{
+    width: 25px;
+    height: 25px;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+}
+.phoneSpan{
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.phoneLabel{
+     color: rgb(84, 84, 84);
+     padding-left: 5px;
+     font-size: 10px;
+}
+.phoneInputLast{
+    width: 30px;
+    height: 25px;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+   box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+}
+.emailInput{
+    width: 40em;
+    border: 1px solid rgb(138, 137, 137);
+    border-top: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 4px 0px inset;
+}
+.submit{
+    margin-top: 10px;
+    text-align: center;
+    font-size: 17px;
+}
+.paraGraph{
+    padding-top: 40px;
+    padding-left: 10px;
+    font-size: 12px;
+    width: 44.5em;
+    color: rgb(72, 71, 71);
+}
+.privacy{
+    color:rgb(64, 117, 134);
+}
+.createForm{
+    color: rgb(2, 2, 255);
+}
+p{
+    font-size: 10px;
+    padding-left: 30px;
+    color: rgb(72, 71, 71);
+}
+.para{
+    padding-right: 30px;
+    font-size: 14px;
+    margin-top: 0px;
+    color: rgb(72, 71, 71);
+}
+.wufooLogo{
+    width: 100px;
+    height: 40px;
+}
