@@ -1,0 +1,372 @@
+body {
+    background-color: rgb(13, 13, 13);
+    margin:15px;
+}
+.wholeContainer{
+    background-color: white;
+    font-family: sans-serif;
+}
+.wufooLogo {
+    background-color: #ff9900 ;
+    margin-bottom: 10px;
+    padding-top: 15px;
+    padding-bottom: 10px;
+}
+.survey {
+    font-size: 1.2em;
+    padding-left: 20px;
+    padding-top: 10px;
+}
+.report {
+    font-size: 13px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    color: rgb(81, 80, 80);
+}
+.line {
+    border-top: 1px dotted black;
+    padding-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.dataContainer {
+    display: flex;
+}
+.entireBox {
+    width: 13em;
+    height: 5em;
+    background-color: rgba(245, 245, 245);
+    text-align: center;
+    border-radius: 20px;
+    padding-top: 10px;
+    border: 1px solid rgb(214, 214, 214);
+    margin-left: 20px;
+    margin-top: 10px;
+    display: inline-block;
+}
+.entire {
+    font-size: 15px;
+    font-weight: 600;
+}
+.year {
+    font-size: 12px;
+}
+.sameNumber{
+    font-weight: 600;
+    font-size: 1.8em;
+}
+.numberOne {
+    color: rgba(210, 69, 30); 
+}
+.numberTwo {
+    color: rgba(122, 169, 70);
+}
+.numberThree {
+    color: rgba(84, 142, 175);
+}
+table,
+th,
+td {
+    border: 1px solid rgb(189, 185, 185);
+    border-collapse: collapse;
+    margin-left: 20px;
+}
+.heading {
+    margin-left: 20px;
+    padding-top: 10px;
+    color: rgb(77, 78, 78);
+}
+tr:hover {
+    background-color: rgba(255, 247, 192);
+}
+
+tr:nth-child(even) {
+    background-color: white;
+}
+
+tr:nth-child(even):hover {
+    background-color: rgba(255, 247, 192);
+}
+
+tr:nth-child(odd) {
+    background-color: rgba(245, 245, 245);
+}
+
+tr:nth-child(odd):hover {
+    background-color: rgba(255, 247, 192);
+}
+.enter {
+    font-weight: 600;
+    padding-left: 10px;
+    font-size: 13px;
+}
+.choice {
+    height: 30px;
+    padding-left: 10px;
+    background-color: rgba(222, 222, 222);
+    width: 55em;
+     font-family: sans-serif;
+    font-size: 13px;
+}
+.percentage {
+    height: 25px;
+    padding-left: 10px;
+    background-color: rgba(222, 222, 222);
+    width: 65em;
+    font-family: sans-serif;
+    font-size: 13px;
+}
+.count {
+    text-align: center;
+    height: 30px;
+    width: 12em;
+    background-color: rgba(222, 222, 222);
+     font-family: sans-serif;
+    font-size: 13px;
+}
+.total {
+    font-weight: 600;
+    background-color: white;
+    padding-top: 10px;
+    padding-right: 5px;
+    text-align: right;
+    font-size: 14px;
+}
+.total:hover {
+    background-color: rgba(255, 247, 192);
+}
+.totalNumber{
+    font-weight: 600;
+}
+.unAnswer {
+    background-color: white;
+    padding: 5px;
+    font-style: italic;
+    padding-right: 5px;
+    text-align: right;
+    font-size: 14px;
+}
+.unAnswer:hover {
+    background-color: rgba(255, 247, 192);
+}
+.lightNumber {
+    text-align: center;
+    font-size: 14px;
+    font-style: italic;
+}
+.totalNumber {
+    font-weight: 600;
+    text-align: center;
+    font-size: 14px;
+}
+.colorPercentage {
+    display: flex;
+    font-style: italic;
+    height: 20px;
+    margin:3px;
+    font-size: 12px;
+}
+.percentageNumber{
+    margin: 3px;
+}
+.blue {
+    width: 36.59%;
+    background-color: rgba(73, 156, 201);
+}
+.red {
+    width: 23.80%;
+    background-color: rgba(229, 63, 17);
+}
+.green {
+    width: 17.80%;
+    background-color: rgba(170, 204, 13);
+}
+.orange {
+    width: 9.81%;
+    background-color: rgba(250, 147, 0);
+}
+.yellow {
+    width: 7.80%;
+    background-color: rgba(249, 204, 11);
+}
+
+.pink {
+    width: 4.90%;
+    background-color: rgba(221, 31, 93);
+}
+
+.blueOne {
+    width: 20.12%;
+    background-color: rgba(73, 156, 201);
+}
+
+.redOne {
+    width: 18.52%;
+    background-color: rgba(229, 63, 17);
+}
+.greenOne {
+    width: 14.81%;
+    background-color: rgba(170, 204, 13);
+}
+.orangeOne {
+    width: 14.66%;
+    background-color: rgba(250, 147, 0);
+}
+.yellowOne {
+    width: 13.76%;
+    background-color: rgba(249, 204, 11);
+}
+.pinkOne {
+    width: 11.73%;
+    background-color: rgba(221, 31, 93);
+}
+.lightBlue {
+    width: 6.39%;
+    background-color: rgba(167, 107, 193);
+}
+.piechartContainer{
+    width: 53em;
+    padding-left: 20px;
+}
+.piechart {
+    padding-left: 2em;
+    display: inline-block;
+    font-size: 20px;
+}
+.notSure {
+    display: flex;
+}
+.sure {
+    padding-left: 5px;
+    font-size: 10px;
+    margin-top: 5px;
+}
+.piechartColor{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-top: 5px;
+}
+.not {
+    background-color: rgba(73, 156, 201);
+}
+.probably {
+    background-color: rgba(229, 63, 17);  
+}
+.definitely {
+    background-color: rgba(170, 204, 13);
+}
+.probablyNot {
+    background-color: rgba(250, 147, 0);
+}
+.definitelyNot {
+    background-color: rgba(249, 204, 11);
+}
+.noColor{
+    width: 30px;
+    color: white;
+}
+.heading {
+    margin: 20px;
+    font-size: 15px;
+}
+.hastag {
+    height: 30px;
+    padding-left: 10px;
+    background-color: rgba(222, 222, 222);
+    width: 10em;
+    font-size: 14px;
+    text-align: center;
+}
+.largeContent {
+    width: 85em;
+    height: 30px;
+    padding-left: 10px;
+    background-color: rgba(222, 222, 222);
+    font-size: 14px;
+}
+.date {
+    width: 15em;
+    height: 30px;
+    padding-left: 10px;
+    background-color: rgba(222, 222, 222);
+    text-align: center;
+    font-size: 14px;
+}
+.number {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px;
+}
+.contentLetter{
+  padding-left: 10px;
+  font-size: 12px;
+}
+.time {
+    text-align: center;
+    font-size: 10px;
+    padding: 10px;
+}
+.view {
+    text-align: center;
+    font-size: 13px;
+    background-color: rgba(222, 222, 222);
+    font-weight: 600;
+    height: 2em;
+}
+.totalOne {
+    height: 2em;
+    text-align: right;
+    font-weight: 600;
+    padding-right: 5px;
+}
+.totalNumberOne{
+    font-weight: 600;
+    padding-left: 10px;
+}
+.unAnswerOne {
+    height: 2em;
+    text-align: right;
+    font-style: italic;
+    padding-right: 5px;
+}
+.unAswerNumberOne{
+    padding-left: 10px;
+    font-style: italic;
+}
+.para {
+    text-align: center;
+    font-weight: 600;
+    padding-top: 20px; 
+}
+.table{
+    width: 95%;  
+}
+.paraGraph {
+    text-align: center;
+    font-size: 13px;
+    padding-bottom: 20px;
+}
+.imageWufoo{
+    justify-items: center;
+     padding-top: 20px;
+     background-color: black;
+     color: white;
+     padding-bottom: 30px;
+}
+.firstImageWufoo{
+    width: 18em;
+    height: 2.5em;
+    background-color:rgba(234, 234, 234);
+    color: rgb(59, 58, 58);
+    padding: 10px;
+    font-size: 13px;
+    border-radius: 15px;
+}
+.imageWufooLast{
+    width:6em;
+    height: 25px;
+    padding-top: 5px;
+    background-color: rgba(234, 234, 234);  
+}
