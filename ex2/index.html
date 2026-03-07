@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/ex2/assest/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-secondary">
+    <div class="card m-auto mt-5" style="width: 34rem;">
+        <div class="bg-info">
+            <h1 class="text-center">Email form</h1>
+        </div>
+        <div id="container-one">
+            <div class="row">
+                <div class="m-3 col">
+                    <label for="formGroupExampleInput" class="form-label">user</label>
+                    <input type="text" class="form-control " id="user">
+                    <div id="erroruser"></div>
+                </div>
+                <div class="m-3 col">
+                    <label for="formGroupExampleInput" class="form-label">Record Id</label>
+                    <input type="text" class="form-control " id="record">
+                    <div id="errorrecord"></div>
+                </div>
+            </div>
+            <div class="m-3">
+                <label for="formGroupExampleInput2" class="form-label">form</label>
+                <input type="text" class="form-control " id="form">
+                <div id="errorform"></div>
+            </div>
+            <div class="m-3">
+                <label for="formGroupExampleInput" class="form-label">to</label>
+                <input type="text" class="form-control " id="to">
+                <div id="errorto"></div>
+            </div>
+            <div class="m-3">
+                <label for="formGroupExampleInput2" class="form-label">cc</label>
+                <input type="text" class="form-control" id="cc">
+                <div id="errorcc"></div>
+            </div>
+            <div class="m-3">
+                <label for="formGroupExampleInput2" class="form-label">comment</label>
+                <input type="text" class="form-control" id="comment">
+                <div id="errorcomment"></div>
+            </div>
+            <div class="m-3">
+                <input type="checkbox" id="check">
+                <label>status checked</label>
+                <div></div>
+            </div>
+             <div class="text-center pb-3"><button class="btn bg-success  text-white mx-auto" onClick="submit()">Submit</button></div>
+        </div>
+    <div id="container-two" style="display: none;">
+        <div class="m-2">Greetings</div>
+        <div id="showuser" class="m-2"></div>
+        <div id="showform" class="m-2"></div>
+        <div id="showto" class="m-2"></div>
+        <div id="showcc" class="m-2"></div>
+        <div id="showcomment" class="m-2"></div>
+        <div>Best Regards,</div>
+        <div>mitrah soft</div>
+        <div class="text-center pb-3"><button class="btn bg-success  text-white " onClick="back()">back</button></div> 
+    </div>
+    </div>
+    <script src="assest/script.js"></script>
+</body>
+</html>
